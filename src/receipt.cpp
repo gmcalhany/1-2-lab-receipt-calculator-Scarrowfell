@@ -1,5 +1,6 @@
 #include "receipt.hpp"
-
+// Peer review suggestion:
+// Consuder adding more descriptive comments explaining each function's purpose.
 // Return the sum of all three item prices.
 double calculateSubtotal(double item1, double item2, double item3) {
     return item1 + item2 + item3;
